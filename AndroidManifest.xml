@@ -6,5 +6,42 @@
     <application
         android:label="@string/arfox_parts_title"
         android:supportsRtl="true"
-        android:theme="@style/Theme.SubSettingsBase.Expressive" />
+        android:theme="@style/Theme.SubSettingsBase.Expressive">
+
+        <activity
+            android:name=".ArfoxPartsActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.arfox.parts.BOOT_ANIMATION" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- Display -> Appearance -->
+        <activity-alias
+            android:name=".BootAnimationTile"
+            android:exported="true"
+            android:label="@string/bootanimation_title"
+            android:targetActivity=".ArfoxPartsActivity">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.display" />
+            <meta-data
+                android:name="com.android.settings.group_key"
+                android:value="category_key_appearance" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="50" />
+            <meta-data
+                android:name="com.android.settings.profile"
+                android:value="primary_profile_only" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/bootanimation_summary" />
+        </activity-alias>
+    </application>
 </manifest>

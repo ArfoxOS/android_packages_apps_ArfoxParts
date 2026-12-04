@@ -5,4 +5,10 @@
 -->
 <resources>
     <string name="arfox_parts_title">Arfox Parts</string>
+
+    <!-- Bootanimation -->
+    <string name="bootanimation_title">Boot Animation</string>
+    <string name="bootanimation_summary">Choose a boot animation</string>
+    <string name="preview_category_title">Preview</string>
+    <string name="bootanimation_selection_title">Animation</string>
 </resources>

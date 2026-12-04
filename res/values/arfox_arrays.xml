@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The ArfoxOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string-array name="bootanimation_names">
+        <item>ArfoxOS</item>
+        <item>Minimalist</item>
+        <item>FoxYou</item>
+        <item>Fox</item>
+    </string-array>
+    <string-array name="bootanimation_values">
+        <item>arfox</item>
+        <item>minimalist</item>
+        <item>foxyou</item>
+        <item>fox</item>
+    </string-array>
+</resources>
