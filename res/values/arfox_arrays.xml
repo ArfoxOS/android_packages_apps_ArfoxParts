@@ -16,4 +16,26 @@
         <item>foxyou</item>
         <item>fox</item>
     </string-array>
+    <string-array name="imitation_preset_names">
+        <item>None</item>
+        <item>Samsung Galaxy S26 Ultra</item>
+        <item>OPPO Find X9 Ultra</item>
+        <item>Xiaomi 17 Ultra</item>
+        <item>Google Pixel 11 Pro XL</item>
+        <item>OnePlus 15</item>
+        <item>Vivo X300 Pro</item>
+        <item>Google Pixel XL</item>
+        <item>Custom</item>
+    </string-array>
+    <string-array name="imitation_preset_values">
+        <item>none</item>
+        <item>s26u</item>
+        <item>oppo_x9u</item>
+        <item>xiaomi_17u</item>
+        <item>pixel11proxl</item>
+        <item>oneplus15</item>
+        <item>vivo_x300pro</item>
+        <item>pixelxl</item>
+        <item>custom</item>
+    </string-array>
 </resources>

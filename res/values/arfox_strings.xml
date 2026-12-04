@@ -1,14 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     Copyright (C) 2026 The ArfoxOS Project
+     Copyright (C) 2024-2025 The ArfoxOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- App Title -->
+    <string name="arfox_title">Arfox Settings</string>
     <string name="arfox_parts_title">Arfox Parts</string>
+
+    <!-- General strings -->
+    <string name="ok">OK</string>
+    <string name="reset">Reset</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="arfox_settings_header">Settings</string>
 
     <!-- Bootanimation -->
     <string name="bootanimation_title">Boot Animation</string>
     <string name="bootanimation_summary">Choose a boot animation</string>
     <string name="preview_category_title">Preview</string>
     <string name="bootanimation_selection_title">Animation</string>
+
+    <!-- ImitationHook -->
+    <string name="imitationhook_title">Imitation Hook</string>
+    <string name="imitationhook_summary">Spoof device identity per app</string>
+    <string name="imitation_apps">Apps</string>
+    <string name="imitation_preset">Preset</string>
+    <string name="imitation_fields">Device identity</string>
+    <string name="imitation_none">Not spoofed</string>
+    <string name="imitation_custom">Custom</string>
+    <string name="imitation_model">Model</string>
+    <string name="imitation_brand">Brand</string>
+    <string name="imitation_manufacturer">Manufacturer</string>
+    <string name="imitation_device">Device</string>
+    <string name="imitation_fingerprint">Fingerprint</string>
+    <string name="imitation_force_stop">Force stop</string>
+    <string name="imitation_force_stopped">App stopped</string>
+    <string name="imitation_no_launch">No launchable activity</string>
+
 </resources>
