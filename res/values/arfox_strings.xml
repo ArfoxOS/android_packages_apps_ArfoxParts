@@ -39,4 +39,15 @@
     <string name="imitation_force_stopped">App stopped</string>
     <string name="imitation_no_launch">No launchable activity</string>
 
+    <!-- Desktop Mode -->
+    <string name="desktop_mode_title">Desktop mode</string>
+    <string name="desktop_mode_top_summary">Desktop workspace and peripheral triggers</string>
+    <string name="desktop_mode_enable_title">Enable desktop mode</string>
+    <string name="desktop_mode_summary">Work with multiple apps in movable windows</string>
+    <string name="desktop_mode_external_only_summary">Available on large screens and external displays</string>
+    <string name="desktop_mode_auto_category">Auto-enable</string>
+    <string name="desktop_mode_on_keyboard_title">Physical keyboard connected</string>
+    <string name="desktop_mode_on_keyboard_summary">Turn on desktop mode when a keyboard is connected</string>
+    <string name="desktop_mode_on_mouse_title">Mouse connected</string>
+    <string name="desktop_mode_on_mouse_summary">Turn on desktop mode when a mouse or touchpad is connected</string>
 </resources>

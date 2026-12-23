@@ -17,6 +17,7 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="com.arfox.parts.BOOT_ANIMATION" />
+                <action android:name="com.arfox.parts.DESKTOP_MODE" />
                 <action android:name="com.arfox.parts.IMITATION_HOOK" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -47,6 +48,40 @@
             <meta-data
                 android:name="com.android.settings.summary"
                 android:resource="@string/bootanimation_summary" />
+        </activity-alias>
+
+        <!-- Top-level -> Desktop Mode -->
+        <activity-alias
+            android:name=".DesktopModeTile"
+            android:exported="true"
+            android:icon="@drawable/ic_settings_desktop_mode"
+            android:label="@string/desktop_mode_title"
+            android:targetActivity=".ArfoxPartsActivity">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.homepage" />
+            <meta-data
+                android:name="com.android.settings.group_key"
+                android:value="top_level_personalize_category" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="-15" />
+            <meta-data
+                android:name="com.android.settings.icon"
+                android:resource="@drawable/ic_settings_desktop_mode" />
+            <meta-data
+                android:name="com.android.settings.icon_color_scheme"
+                android:value="orange" />
+            <meta-data
+                android:name="com.android.settings.profile"
+                android:value="primary_profile_only" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/desktop_mode_top_summary" />
         </activity-alias>
     </application>
 </manifest>

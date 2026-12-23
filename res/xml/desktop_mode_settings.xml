@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The ArfoxOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/desktop_mode_title">
+
+    <SwitchPreferenceCompat
+        android:key="arfox_desktop_mode"
+        android:title="@string/desktop_mode_enable_title"
+        android:summary="@string/desktop_mode_summary"
+        android:defaultValue="false" />
+
+    <PreferenceCategory android:title="@string/desktop_mode_auto_category">
+        <SwitchPreferenceCompat
+            android:key="arfox_desktop_mode_on_keyboard"
+            android:title="@string/desktop_mode_on_keyboard_title"
+            android:summary="@string/desktop_mode_on_keyboard_summary"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="arfox_desktop_mode_on_mouse"
+            android:title="@string/desktop_mode_on_mouse_title"
+            android:summary="@string/desktop_mode_on_mouse_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
