@@ -60,4 +60,7 @@
     <string name="credits_desktop_category">Desktop Mode &amp; Launcher</string>
     <string name="credits_openbook_title">OpenBook (Mhsbrian/OpenBook)</string>
     <string name="credits_openbook_summary">Desktop taskbar, All Apps glass panel, window overview, desk gestures, and keyboard shortcuts</string>
+    <string name="credits_artwork_category">Artwork</string>
+    <string name="credits_wallpaper_title">ThatJoshGuy</string>
+    <string name="credits_wallpaper_summary">Default wallpaper</string>
 </resources>

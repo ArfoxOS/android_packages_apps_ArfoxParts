@@ -28,4 +28,15 @@
         </Preference>
     </PreferenceCategory>
 
+    <PreferenceCategory android:title="@string/credits_artwork_category">
+        <Preference
+            android:key="credits_wallpaper"
+            android:title="@string/credits_wallpaper_title"
+            android:summary="@string/credits_wallpaper_summary">
+            <intent
+                android:action="android.intent.action.VIEW"
+                android:data="https://thatjoshguy.me/" />
+        </Preference>
+    </PreferenceCategory>
+
 </PreferenceScreen>
