@@ -15,6 +15,7 @@ import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
 public final class ArfoxPartsActivity extends CollapsingToolbarBaseActivity {
 
     public static final String ACTION_BOOT_ANIMATION = "com.arfox.parts.BOOT_ANIMATION";
+    public static final String ACTION_CREDITS = "com.arfox.parts.CREDITS";
     public static final String ACTION_DESKTOP_MODE = "com.arfox.parts.DESKTOP_MODE";
     public static final String ACTION_IMITATION_HOOK = "com.arfox.parts.IMITATION_HOOK";
     public static final String EXTRA_PACKAGE = "com.arfox.parts.extra.PACKAGE_NAME";
@@ -29,6 +30,8 @@ public final class ArfoxPartsActivity extends CollapsingToolbarBaseActivity {
         final String action = getIntent().getAction();
         final boolean imitation = component.endsWith("ImitationHookTile")
                 || ACTION_IMITATION_HOOK.equals(action);
+        final boolean credits = component.endsWith("CreditsTile")
+                || ACTION_CREDITS.equals(action);
         final boolean desktopMode = component.endsWith("DesktopModeTile")
                 || ACTION_DESKTOP_MODE.equals(action);
 
@@ -40,6 +43,8 @@ public final class ArfoxPartsActivity extends CollapsingToolbarBaseActivity {
                 final Bundle args = new Bundle();
                 args.putString(EXTRA_PACKAGE, getIntent().getStringExtra(EXTRA_PACKAGE));
                 fragment.setArguments(args);
+            } else if (credits) {
+                fragment = new CreditsFragment();
             } else if (desktopMode) {
                 fragment = new DesktopModeFragment();
             } else {

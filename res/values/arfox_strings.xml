@@ -50,4 +50,14 @@
     <string name="desktop_mode_on_keyboard_summary">Turn on desktop mode when a keyboard is connected</string>
     <string name="desktop_mode_on_mouse_title">Mouse connected</string>
     <string name="desktop_mode_on_mouse_summary">Turn on desktop mode when a mouse or touchpad is connected</string>
+
+    <!-- ArfoxOS Credits -->
+    <string name="arfox_credits_title">ArfoxOS credits</string>
+    <string name="arfox_credits_summary">Acknowledgements &amp; open-source projects</string>
+    <string name="credits_arfox_category">ArfoxOS</string>
+    <string name="credits_arfoxos_title">The ArfoxOS Project</string>
+    <string name="credits_arfoxos_summary">Built on LineageOS &amp; AOSP</string>
+    <string name="credits_desktop_category">Desktop Mode &amp; Launcher</string>
+    <string name="credits_openbook_title">OpenBook (Mhsbrian/OpenBook)</string>
+    <string name="credits_openbook_summary">Desktop taskbar, All Apps glass panel, window overview, desk gestures, and keyboard shortcuts</string>
 </resources>

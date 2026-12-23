@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The ArfoxOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/arfox_credits_title">
+
+    <PreferenceCategory android:title="@string/credits_arfox_category">
+        <Preference
+            android:key="credits_arfoxos"
+            android:title="@string/credits_arfoxos_title"
+            android:summary="@string/credits_arfoxos_summary">
+            <intent
+                android:action="android.intent.action.VIEW"
+                android:data="https://github.com/ArfoxOS" />
+        </Preference>
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/credits_desktop_category">
+        <Preference
+            android:key="credits_openbook"
+            android:title="@string/credits_openbook_title"
+            android:summary="@string/credits_openbook_summary">
+            <intent
+                android:action="android.intent.action.VIEW"
+                android:data="https://github.com/Mhsbrian/OpenBook" />
+        </Preference>
+    </PreferenceCategory>
+
+</PreferenceScreen>
